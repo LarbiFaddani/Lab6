@@ -1,0 +1,3 @@
+# Uniquement pour la commande optionnelle d'extraction PDF.
+# L'audit du dépôt, le QCM et les tests utilisent la bibliothèque standard Python.
+PyMuPDF>=1.24

@@ -1,0 +1,11 @@
+ID,Titre,Résumé,Décision_attendue,Motif_attendu
+SIM-001,Android image recognition using deep learning evaluated experimentally,Android platform using convolutional neural networks. Experiment evaluation and benchmark.,Inclure,
+SIM-002,AI-powered desktop medical app,Deep learning evaluation on desktop computers.,Exclure,E1
+SIM-003,Android inventory management,Android CRUD mobile application and simple menus.,Exclure,E2
+SIM-004,Android artificial intelligence conceptual proposal,Android machine learning concept with planned future testing.,Exclure,E3
+SIM-005,Android deep learning benchmark,An Android deep learning benchmark and experimental comparison.,Inclure,
+SIM-006,Blockchain analytics for remote servers,Deep learning evaluation on remote servers.,Exclure,E1
+SIM-007,Android natural language processing,Android artificial intelligence models; an evaluation is described.,Inclure,
+SIM-008,Android rule-based alarm,Android monitoring with fixed handwritten rules.,Exclure,E2
+SIM-009,Android deep learning pilot,Android deep learning model with experimental testing.,Inclure,
+SIM-010,Android machine learning architecture without results,Android machine learning plan with no reported measurements.,Exclure,E3

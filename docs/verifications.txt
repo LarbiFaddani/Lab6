@@ -1,0 +1,34 @@
+LAB 6 — VÉRIFICATIONS ET DÉFIS
+Recherche : Blockchain-Enabled Trustworthy Federated Learning for Secure and Privacy-Preserving Collaborative AI
+Date : 08/12/2026
+
+1) Quel code d'exclusion attribuer à une étude ne portant pas sur Android mais utilisant l'IA ?
+Réponse attendue dans le TP : E1.
+Explication : dans le scénario pédagogique du TP, Android fait partie des critères d'éligibilité ; une étude sans Android est donc exclue sous E1, même si elle utilise l'IA.
+ATTENTION — adaptation à la SLR réelle : dans notre protocole Blockchain–Federated Learning, E1 signifie « hors période de publication définie ou indisponible à la date de la recherche ». L'absence d'Android n'est PAS un motif d'exclusion. Ne pas réutiliser la règle Android dans notre tableau maître.
+
+2) Comment calculer l'accord simple entre deux évaluateurs ?
+Réponse : taux d'accord (%) = (nombre de références avec décision identique de A et B / nombre total de références évaluées par les deux) × 100.
+Exemple pédagogique : 85 accords pour 100 références communes = 85 %.
+Limite : l'accord simple ne tient pas compte de l'accord attendu par hasard ; le kappa de Cohen constitue une mesure complémentaire si deux évaluateurs humains ont réellement évalué indépendamment les mêmes références. Dans notre LAB 6, le screening assisté par IA ne constitue pas un double screening humain indépendant : aucun accord ou kappa réel ne doit être inventé.
+
+3) Quel motif employer si un texte intégral est inaccessible après deux tentatives ?
+Réponse attendue dans le TP : E7.
+Explication : E7 correspond à une impossibilité d'accéder au texte intégral après deux tentatives documentées (date, URL/source, canal et résultat).
+Précision PRISMA 2020 : consigner ces rapports dans la catégorie « rapports recherchés mais non récupérés » (reports not retrieved), distincte des rapports évalués en texte intégral puis exclus pour un motif scientifique. Une absence de PDF constatée une seule fois ne suffit pas à attribuer définitivement E7.
+
+DÉFI SUPPLÉMENTAIRE 1 — Screening de 10 références simulées
+Statut : NON CALCULABLE AVEC LES FICHIERS DISPONIBLES.
+Le fichier « exemple_simule.csv » mentionné dans l'énoncé n'a pas été fourni ni retrouvé. Aucun nombre d'inclusions, exclusions ou incertains n'est donc déclaré. Le script « screening_exemple_simule.py » fourni avec ce document permettra de calculer les effectifs réels dès réception du fichier. Pour ce défi seulement, le script applique les critères pédagogiques Android/IA/évaluation ; ces règles ne sont pas celles de la SLR Blockchain–FL.
+
+DÉFI SUPPLÉMENTAIRE 2 — Désaccord sur la référence S042
+Évaluateur A : Inclure.
+Évaluateur B : Exclure, motif E2.
+Proposition de résolution : relire ensemble le titre, le résumé et, si besoin, le texte intégral de S042 ; vérifier si l'étude satisfait précisément le critère auquel se rapporte E2 et enregistrer les passages justifiant la décision.
+Si E2 est confirmé : décision finale « Exclure — E2 », avec justification factuelle.
+Si E2 n'est pas confirmé et que les autres critères sont satisfaits : décision finale « Inclure », avec justification factuelle.
+Si le désaccord persiste : solliciter un troisième évaluateur indépendant pour arbitrer, puis consigner sa décision motivée, la date et les évaluateurs impliqués.
+Sans le contenu de S042, il serait injustifié de choisir définitivement l'une de ces deux options. Dans la SLR réelle, E2 correspond à l'absence de Federated Learning, tandis que son sens peut différer dans l'exemple Android du TP.
+
+ÉTAT DES LIVRABLES DE LA SLR RÉELLE
+301 rapports PDF ont été extraits et font l'objet d'un screening assisté ; 285 inclusions ont été confirmées par le chercheur et 16 exclusions sont proposées avec des motifs E4/E5/E6, encore à confirmer formellement. Le screening de l'ensemble des 7 041 notices et la récupération/documentation des 1 371 textes manquants ne sont pas achevés. Le rapport PRISMA joint demeure PROVISOIRE, et non publiable comme diagramme final.

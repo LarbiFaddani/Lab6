@@ -1,0 +1,23 @@
+{
+  "statut": "PRISMA_PROVISOIRE",
+  "notices_identifiees": 14311,
+  "doublons_retires": 7270,
+  "notices_uniques": 7041,
+  "candidats_pdf_provisoires": 1672,
+  "rapports_texte_integral_recuperes_et_examines": 301,
+  "rapports_non_obtenus_dans_corpus": 1371,
+  "inclusions_confirmees_par_chercheur": 285,
+  "exclusions_proposees_non_confirmees": 16,
+  "incertains_dans_lot_301": 0,
+  "motifs_exclusion_proposes": {
+    "E4": 4,
+    "E5": 4,
+    "E6": 8
+  },
+  "decisions_titre_resume_humaines": 0,
+  "decision_validation": {
+    "Confirmée par le chercheur": 285,
+    "En attente de confirmation": 16
+  },
+  "rappel": "Nombre d'études DISTINCTES incluses non déterminé ; ne pas assimiler automatiquement 285 rapports à 285 études."
+}

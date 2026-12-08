@@ -1,0 +1,29 @@
+{
+  "identifies": 14311,
+  "scopus": 3751,
+  "wos": 2416,
+  "ieee": 3574,
+  "openalex": 4570,
+  "duplicates": 7270,
+  "unique": 7041,
+  "candidates": 1672,
+  "fulltexts": 301,
+  "not_retrieved": 1371,
+  "remaining_titles": 5369,
+  "include_validated": 285,
+  "exclude_proposed": 16,
+  "exclude_confirmed": 0,
+  "title_confirmed": 0,
+  "auto_title": {
+    "Incertain": 3550,
+    "Inclure": 1668,
+    "Exclure": 1823
+  },
+  "reason_proposed": {
+    "E6": 8,
+    "E5": 4,
+    "E4": 4
+  },
+  "studies_included": "non déterminé (285 rapports, études à dédupliquer)",
+  "E7_confirmed": 0
+}

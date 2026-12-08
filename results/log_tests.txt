@@ -1,0 +1,13 @@
+test_kappa_perfect (test_core.ScreeningTest.test_kappa_perfect) ... ok
+test_missing_assessors_no_kappa (test_core.ScreeningTest.test_missing_assessors_no_kappa) ... ok
+test_no_duplicates (test_core.ScreeningTest.test_no_duplicates) ... ok
+test_simple_agreement (test_core.ScreeningTest.test_simple_agreement) ... ok
+test_simulated_10_only (test_core.ScreeningTest.test_simulated_10_only) ... ok
+test_tutoriel_android (test_core.ScreeningTest.test_tutoriel_android) ... ok
+test_decisions_are_honestly_classified (test_real_data.CorpusAuditTest.test_decisions_are_honestly_classified) ... ok
+test_prisma_counts (test_real_data.CorpusAuditTest.test_prisma_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.120s
+
+OK
